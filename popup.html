@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlgoPilot</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🚀 AlgoPilot</h1>
+    </header>
+
+    <!-- Main view -->
+    <div id="mainView">
+      <div id="problemInfo" class="problem-info hidden">
+        <div class="site-badge">
+          <span id="siteName">Unknown</span>
+        </div>
+        <h2 id="problemTitle">Problem Title</h2>
+      </div>
+
+
+
+
+      <div class="help-level-selector">
+        <label>Choose help level:</label>
+        <div class="radio-group">
+          <label class="radio-option">
+            <input type="radio" name="helpLevel" value="hints" checked>
+            <span>💡 Hints</span>
+            <small>Strategic guidance only</small>
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="helpLevel" value="stepByStep">
+            <span>📝 Step-by-Step</span>
+            <small>Detailed walkthrough</small>
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="helpLevel" value="fullSolution">
+            <span>✅ Full Solution</span>
+            <small>Complete code</small>
+          </label>
+        </div>
+      </div>
+
+      <button id="getHelpBtn" class="primary-btn">Get Help</button>
+
+      <div id="loadingState" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Analyzing problem...</p>
+      </div>
+
+      <div id="solutionContainer" class="solution hidden">
+        <div class="solution-header">
+          <h3>Solution</h3>
+          <button id="copyBtn" class="copy-btn" title="Copy to clipboard">📋 Copy</button>
+        </div>
+        <div id="solutionContent" class="solution-content"></div>
+      </div>
+
+      <div id="errorContainer" class="error hidden">
+        <p id="errorMessage"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

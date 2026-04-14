@@ -1,0 +1,16 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+config.js
+
+# Build outputs
+dist/
+build/
+
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
